@@ -72,7 +72,7 @@ enum class OptionValueType(
     }
 
     private companion object {
-        private val TEMPLATE = Regex("\\{\\{(?:(?!}}).)*}}")
+        private val TEMPLATE = Regex("\\{\\{[a-zA-Z_][a-zA-Z0-9_-]*}}")
 
         // Names that would conflict with a Hurl function
         private val RESERVED_VARIABLE_NAMES = setOf("getEnv", "newDate", "newUuid")
